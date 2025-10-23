@@ -1,0 +1,6 @@
+.env
+reports/
+__pycache__/
+.vscode/
+*.pyc
+venv/
